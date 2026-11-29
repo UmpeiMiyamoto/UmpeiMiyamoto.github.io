@@ -1,0 +1,38 @@
+.intro-player {
+  position: relative;
+  max-width: 1000px;
+  margin: 24px auto 0;
+}
+.intro-player video {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: 1920 / 824;
+  border-radius: 12px;
+  background: #10191c;
+}
+.intro-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  border: 1px solid #e2c795;
+  border-radius: 999px;
+  background: #10191ce8;
+  color: #f5efdf;
+  font: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.intro-play[hidden] { display: none; }
+.intro-play:hover { background: #253238; }
+.intro-play:focus-visible { outline: 3px solid #e2c795; outline-offset: 5px; }
+@media (max-width: 480px) {
+  .intro-play { padding: 10px 16px; font-size: 15px; }
+}

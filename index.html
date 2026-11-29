@@ -7,6 +7,7 @@
   <title>宮本 雲平 | Umpei Miyamoto</title>
   <link rel="stylesheet" href="assets/css/styles.css?v=20260616-1">
   <link rel="stylesheet" href="assets/css/warm-guide.css?v=20261009-13">
+  <link rel="stylesheet" href="assets/css/intro-video_20261129.css">
 </head>
 <body class="guide-home">
   <header class="site-header">
@@ -47,19 +48,6 @@
         <img src="assets/img/lecturing.jpg" alt="講義中の宮本雲平">
         <figcaption>講義と研究の日々</figcaption>
       </figure>
-    </section>
-
-    <section class="band paper" aria-labelledby="intro-video-heading">
-      <div class="container">
-        <h2 id="intro-video-heading">研究と教育の紹介動画</h2>
-        <a href="assets/guide/researchmap-cinema_20261129h.html" target="_blank" rel="noopener noreferrer" style="display:block;max-width:1000px;margin:24px auto 0">
-          <picture>
-            <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/researchmap-cinema_20261129h.jpg">
-            <img src="assets/guide/researchmap-cinema_20261129h.gif" alt="数式を手がかりに，宮本雲平の研究と教育を紹介する動画を音声付きで再生" width="800" height="344" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px">
-          </picture>
-        </a>
-        <p style="text-align:center">クリックすると音声付き動画を別タブで再生します</p>
-      </div>
     </section>
 
     <section class="band paper">
@@ -115,6 +103,19 @@
               <dd>日本物理学会，JGRG，日本応用数理学会</dd>
             </div>
           </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="band paper" aria-labelledby="intro-video-heading">
+      <div class="container">
+        <h2 id="intro-video-heading">研究と教育の紹介動画</h2>
+        <div class="intro-player" data-intro-player>
+          <video id="intro-video-ja" class="lesson-video intro-video" controls playsinline preload="metadata" poster="assets/guide/researchmap-cinema_20261129h.jpg" width="1920" height="824" aria-label="宮本雲平の研究と教育の紹介動画，日本語音声付き">
+            <source src="assets/guide/researchmap-cinema_20261129h.mp4" type="video/mp4">
+            <a href="assets/guide/researchmap-cinema_20261129h.mp4">動画を開く</a>
+          </video>
+          <button class="intro-play" data-intro-play type="button" aria-controls="intro-video-ja" hidden><span aria-hidden="true">▶</span> 音声付きで再生</button>
         </div>
       </div>
     </section>
@@ -207,5 +208,6 @@
   <script src="assets/js/site.js?v=20261009-10"></script>
   <script src="assets/js/guide.js?v=20261009-10"></script>
   <script src="assets/js/navigation.js?v=20261009-1"></script>
+  <script src="assets/js/intro-video_20261129.js"></script>
 </body>
 </html>
