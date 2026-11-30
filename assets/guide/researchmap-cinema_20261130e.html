@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="宮本雲平の研究と教育を紹介する，日本語ナレーション・字幕付き動画．">
+<title>宮本 雲平｜研究と教育の紹介</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#10191c;color:#f5f3eb;font-family:system-ui,'Hiragino Kaku Gothic ProN',sans-serif}main{max-width:1200px;margin:auto}video{display:block;width:100%;height:auto;background:#10191c}nav{display:flex;gap:18px;flex-wrap:wrap;align-items:center;padding:16px}button,a{font:inherit}button{border:0;border-radius:7px;background:#ddbf89;color:#151b20;padding:11px 18px;font-weight:600;cursor:pointer}a{color:#e2c795;text-underline-offset:4px}button:focus-visible,a:focus-visible{outline:3px solid #f5f3eb;outline-offset:4px}
+</style>
+</head>
+<body>
+<main>
+<video id="intro" controls autoplay playsinline preload="metadata" poster="researchmap-cinema_20261130e.jpg" width="1920" height="824" aria-label="宮本雲平の研究と教育の紹介動画，日本語音声・字幕付き">
+<source src="researchmap-cinema_20261130e.mp4" type="video/mp4">
+<a href="researchmap-cinema_20261130e.mp4">音声付き動画を開く</a>
+</video>
+<nav aria-label="動画の操作">
+<button id="start" type="button" aria-controls="intro" hidden>音声付きで再生</button>
+<a href="https://researchmap.jp/read0205537">researchmap</a>
+<a href="https://umpeimiyamoto.github.io/">ホームページ</a>
+</nav>
+</main>
+<script>
+'use strict';
+const video=document.getElementById('intro'),start=document.getElementById('start');
+video.defaultMuted=false;
+video.muted=false;
+video.volume=1;
+function playWithSound(){
+  video.muted=false;
+  if(video.volume===0) video.volume=1;
+  const playback=video.play();
+  if(playback) playback.catch(()=>{start.hidden=false;});
+}
+start.addEventListener('click',playWithSound);
+video.addEventListener('playing',()=>{start.hidden=true;});
+playWithSound();
+</script>
+</body>
+</html>

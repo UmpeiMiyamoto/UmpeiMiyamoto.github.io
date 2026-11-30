@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An introduction to Umpei Miyamoto’s research and education, with English narration and captions.">
+<title>Umpei Miyamoto | Research and Education</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#10191c;color:#f5f3eb;font-family:system-ui,'Hiragino Kaku Gothic ProN',sans-serif}main{max-width:1200px;margin:auto}video{display:block;width:100%;height:auto;background:#10191c}nav{display:flex;gap:18px;flex-wrap:wrap;align-items:center;padding:16px}button,a{font:inherit}button{border:0;border-radius:7px;background:#ddbf89;color:#151b20;padding:11px 18px;font-weight:600;cursor:pointer}a{color:#e2c795;text-underline-offset:4px}button:focus-visible,a:focus-visible{outline:3px solid #f5f3eb;outline-offset:4px}
+</style>
+</head>
+<body>
+<main>
+<video id="intro" controls autoplay playsinline preload="metadata" poster="researchmap-cinema_en_20261130c.jpg" width="1920" height="824" aria-label="Umpei Miyamoto’s research and education, with English narration and captions">
+<source src="researchmap-cinema_en_20261130c.mp4" type="video/mp4">
+<a href="researchmap-cinema_en_20261130c.mp4">Open the video with sound</a>
+</video>
+<nav aria-label="Video controls">
+<button id="start" type="button" aria-controls="intro" hidden>Play with sound</button>
+<a href="https://researchmap.jp/read0205537/?lang=en">researchmap</a>
+<a href="https://umpeimiyamoto.github.io/en/">Website</a>
+</nav>
+</main>
+<script>
+'use strict';
+const video=document.getElementById('intro'),start=document.getElementById('start');
+video.defaultMuted=false;
+video.muted=false;
+video.volume=1;
+function playWithSound(){
+  video.muted=false;
+  if(video.volume===0) video.volume=1;
+  const playback=video.play();
+  if(playback) playback.catch(()=>{start.hidden=false;});
+}
+start.addEventListener('click',playWithSound);
+video.addEventListener('playing',()=>{start.hidden=true;});
+playWithSound();
+</script>
+</body>
+</html>
