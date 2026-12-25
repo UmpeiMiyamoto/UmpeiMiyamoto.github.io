@@ -13,6 +13,12 @@ main{touch-action:none;-webkit-user-select:none}main.pen{cursor:crosshair}
 button.active{background:#a73142}select{font:inherit;background:#0c3850;color:white;border:0;border-radius:10px;padding:5px;max-width:100px}
 nav{max-width:99vw;white-space:normal;text-align:center;width:max-content}
 @media(max-width:700px){button,select{font-size:12px;padding:6px}}
+body.touch{grid-template-rows:minmax(0,1fr) auto;grid-template-columns:100%}
+.touch main{width:min(100vw,var(--fit,100vw))}
+.touch nav{position:static;transform:none;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:3px;max-width:100%;width:100%;padding:5px 4px max(6px,env(safe-area-inset-bottom));background:#081d31;border-radius:0;box-shadow:none;touch-action:manipulation}
+.touch button,.touch select{min-height:44px;min-width:44px;white-space:nowrap;font-size:clamp(13px,1.8vw,16px)}
+.touch button:not(.active){background:#143650}
+.touch button:active{background:#266074}
 </style>
 <main><canvas width="1920" height="1080"></canvas><img alt=""><canvas width="1920" height="1080"></canvas><canvas width="1920" height="1080" id="ink"></canvas></main>
 <nav aria-label="投影操作"><button title="前へ (←)">◀</button><select aria-label="ページ選択"></select><button title="次へ (→)">▶</button><button>一時停止 P</button><button>全画面 F</button><button>元の図 S</button><button>ペン B</button><button>戻す Z</button><button>消す</button></nav>
@@ -393,13 +399,13 @@ main.onpointerup=e=>{
  if(stroke?.id===e.pointerId){
   stroke.pts.push(point(e));paint();stroke=null;tap=null
   if(e.pointerType==='pen')guardUntil=performance.now()+700
-  if(e.clientY>innerHeight-55)show()
+  if(!touchDevice&&e.clientY>innerHeight-55)show()
   return
  }
  if(tap?.id!==e.pointerId)return
  let startTap=tap;tap=null
  if(e.pointerType==='pen'||pen||stroke||performance.now()<guardUntil)return
- if(e.clientY>innerHeight-55){show();return}
+ if(!touchDevice&&e.clientY>innerHeight-55){show();return}
  if(performance.now()-startTap.time<650&&Math.hypot(e.clientX-startTap.x,e.clientY-startTap.y)<10)
   go(i+(e.clientX<innerWidth*.25?-1:1))
 }
@@ -410,7 +416,15 @@ function frame(now){
  if(now-last>=30){if(!paused){t+=(now-last)/1000;draw()}last=now}
  requestAnimationFrame(frame)
 }
-function show(){nav.classList.remove('hide');clearTimeout(timer);timer=setTimeout(()=>{if(document.activeElement!==$('select'))nav.classList.add('hide')},2400)}
+const touchDevice=navigator.maxTouchPoints>0||matchMedia('(any-pointer:coarse)').matches
+if(touchDevice){
+ document.body.classList.add('touch')
+ const fit=()=>main.style.setProperty('--fit',Math.max(0,document.body.clientHeight-Math.ceil(nav.getBoundingClientRect().height)-1)*16/9+'px')
+ const observer=new ResizeObserver(fit)
+ observer.observe(nav);observer.observe(document.body)
+ window.addEventListener('resize',fit);fit()
+}
+function show(){nav.classList.remove('hide');clearTimeout(timer);if(touchDevice)return;timer=setTimeout(()=>{if(document.activeElement!==$('select'))nav.classList.add('hide')},2400)}
 function pause(){paused=!paused;buttons[2].textContent=paused?'再生 P':'一時停止 P';show()}
 function full(){
  if(document.fullscreenElement)document.exitFullscreen()
@@ -420,7 +434,7 @@ function full(){
 buttons[0].onclick=()=>go(i-1);buttons[1].onclick=()=>go(i+1);buttons[2].onclick=pause;buttons[3].onclick=full
 document.onfullscreenchange=()=>buttons[3].textContent=document.fullscreenElement?'解除 F':'全画面 F'
 document.onpointermove=e=>{if(!stroke&&e.pointerType==='mouse')show()}
-main.addEventListener('pointerdown',e=>{if(e.clientY>innerHeight-55&&e.pointerType==='touch')show()})
+
 nav.onclick=e=>{if(e.target.tagName==='BUTTON')e.target.blur();show()}
 
 document.onkeydown=e=>{
