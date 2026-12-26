@@ -235,34 +235,43 @@ window.initializeSitePage = function () {
       const withSummary = list.dataset.summary === "true";
       const search = document.querySelector("[data-publication-search]");
       const filters = document.querySelectorAll("[data-publication-filter]");
-      function render() {
+      function render(refreshMath = false) {
         const active = document.querySelector("[data-publication-filter].is-active");
         const theme = active ? active.dataset.publicationFilter : (list.dataset.theme || "all");
         const query = search ? search.value.trim().toLowerCase() : "";
         let papers = (data.publications || []).filter(themeFilters[theme] || themeFilters.all);
         if (query) papers = papers.filter(function (paper) {
-          return [paper.title, (paper.authors || []).join(" "), paper.year, paper.primary, paper.summary].join(" ").toLowerCase().includes(query);
+          return [paper.title, (paper.authors || []).join(" "), paper.year, paper.primary, ...(paper.categories || []),
+            paper.summary, paper.summaryJa, paper.id, paper.dataDoi].join(" ").toLowerCase().includes(query);
         });
         if (limit > 0) papers = papers.slice(0, limit);
+        const math = refreshMath && withSummary && window.MathJax;
+        if (math) math.typesetClear?.([list]);
         list.innerHTML = papers.length ? papers.map(function (paper) {
           const cats = (paper.categories || []).slice(0, 3).map(function (cat) { return `<span class="tag">${escapeHTML(cat)}</span>`; }).join("");
           const summary = lang === "ja" ? getJapanesePublicationSummary(paper) : truncate(paper.summary, 360);
           return `<article class="paper-card">
-            <div class="paper-meta"><span>${escapeHTML(paper.year)}</span><span>${escapeHTML((paper.authors || []).join(", "))}</span><a href="${escapeHTML(paper.url)}">${labels[lang].arxiv}:${escapeHTML(paper.id)}</a></div>
+            <div class="paper-meta">
+              <span>${escapeHTML(paper.year)}</span>
+              <span>${escapeHTML((paper.authors || []).join(", "))}</span>
+              <a href="${escapeHTML(paper.url)}">${labels[lang].arxiv}:${escapeHTML(paper.id)}</a>
+              ${paper.dataDoi ? `<a href="https://doi.org/${escapeHTML(paper.dataDoi)}">${lang === "ja" ? "数値データとコード" : "Numerical data and code"} (Zenodo)</a>` : ""}
+            </div>
             <h3><a href="${escapeHTML(paper.url)}">${escapeHTML(paper.title)}</a></h3>
             ${withSummary ? `<p class="paper-summary">${escapeHTML(summary)}</p>` : ""}
             <div class="tag-row">${cats}</div>
           </article>`;
         }).join("") : `<div class="no-results">${labels[lang].noPapers}</div>`;
+        if (math) math.typesetPromise?.([list]);
       }
       filters.forEach(function (button) {
         button.addEventListener("click", function () {
           filters.forEach(function (node) { node.classList.remove("is-active"); });
           button.classList.add("is-active");
-          render();
+          render(true);
         });
       });
-      if (search) search.addEventListener("input", render);
+      if (search) search.addEventListener("input", () => render(true));
       render();
     });
   }

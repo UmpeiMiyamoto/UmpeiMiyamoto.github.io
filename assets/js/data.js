@@ -1,6 +1,29 @@
 window.SITE_DATA = {
   "publications": [
     {
+      "id": "2612.38315",
+      "year": "2026",
+      "title": "Wormrings in five dimensions",
+      "authors": [
+        "Masato Nozawa",
+        "Umpei Miyamoto",
+        "Takashi Torii"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "primary": "gr-qc",
+      "url": "https://arxiv.org/abs/2612.38315",
+      "dataDoi": "10.5281/zenodo.25553498",
+      "summary": "We construct exact solutions for static wormholes in five dimensions whose throats have the ring topology $S^1 \\times S^2$. By numerically finding stable minimal hypersurfaces, we show that a single spacetime can contain four throats, two with ring topology and two with spherical topology $S^3$.",
+      "themes": [
+        "gravity",
+        "geometry"
+      ],
+      "summaryJa": "5次元時空で，リング状の喉 ($S^1 \\times S^2$) をもつ静的ワームホール「ワームリング」の厳密解を構成しました．安定な極小超曲面を数値的に調べ，リング状の喉と球面状の喉 ($S^3$) が同じ時空に2つずつ共存しうることを示しました．"
+    },
+    {
       "id": "2607.10609",
       "year": "2026",
       "title": "The critical radius of compressible capillary drops: viscosity, thermodynamics, and diffuse-interface scales",
