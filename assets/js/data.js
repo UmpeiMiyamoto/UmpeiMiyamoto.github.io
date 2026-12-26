@@ -86,6 +86,8 @@ window.SITE_DATA = {
     {
       "id": "2411.08486",
       "year": "2024",
+      "citation": "Classical and Quantum Gravity 42, 125009 (2025)",
+      "doi": "10.1088/1361-6382/ade047",
       "title": "Determining parameters of Kerr-Newman black holes by shadow observation from finite distance and spatial infinity",
       "authors": [
         "Kenta Hioki",
@@ -106,6 +108,8 @@ window.SITE_DATA = {
     {
       "id": "2311.16802",
       "year": "2023",
+      "citation": "Physical Review D 109, 044030 (2024)",
+      "doi": "10.1103/PhysRevD.109.044030",
       "title": "Determining parameters of Kerr black holes at finite distance by shadow observation",
       "authors": [
         "Kenta Hioki",
@@ -126,6 +130,8 @@ window.SITE_DATA = {
     {
       "id": "2306.12211",
       "year": "2023",
+      "citation": "JSIAM Letters 15, 9–12 (2023)",
+      "doi": "10.14495/jsiaml.15.9",
       "title": "Stability of hypersurfaces of constant mean curvature with free boundary in two parallel hyperplanes",
       "authors": [
         "Miyuki Koiso",
@@ -146,6 +152,8 @@ window.SITE_DATA = {
     {
       "id": "2210.02164",
       "year": "2022",
+      "citation": "Physical Review D 107, 044042 (2023)",
+      "doi": "10.1103/PhysRevD.107.044042",
       "title": "Determining parameters of a spherical black hole with a thin accretion disk by observing its shadow",
       "authors": [
         "Kenta Hioki",
@@ -166,6 +174,8 @@ window.SITE_DATA = {
     {
       "id": "1910.01528",
       "year": "2019",
+      "citation": "Physical Review D 101, 044023 (2020)",
+      "doi": "10.1103/PhysRevD.101.044023",
       "title": "Escape probability of a photon emitted near the black hole horizon",
       "authors": [
         "Kota Ogasawara",
@@ -188,6 +198,8 @@ window.SITE_DATA = {
     {
       "id": "1905.01705",
       "year": "2019",
+      "citation": "Japan Journal of Industrial and Applied Mathematics 41, 233–268 (2024)",
+      "doi": "10.1007/s13160-023-00601-x",
       "title": "Stability of hypersurfaces with constant mean curvature trapped between two parallel hyperplanes",
       "authors": [
         "Miyuki Koiso",
@@ -209,6 +221,8 @@ window.SITE_DATA = {
     {
       "id": "1811.03702",
       "year": "2018",
+      "citation": "Physical Review D 98, 103019 (2018)",
+      "doi": "10.1103/PhysRevD.98.103019",
       "title": "Systematical study of pulsar light curves with special relativistic effects",
       "authors": [
         "Hajime Sotani",
@@ -228,6 +242,8 @@ window.SITE_DATA = {
     {
       "id": "1807.09071",
       "year": "2018",
+      "citation": "Physical Review D 98, 044017 (2018)",
+      "doi": "10.1103/PhysRevD.98.044017",
       "title": "Pulse profiles of highly compact pulsars in general relativity",
       "authors": [
         "Hajime Sotani",
@@ -248,6 +264,8 @@ window.SITE_DATA = {
     {
       "id": "1805.02367",
       "year": "2018",
+      "citation": "Physical Review D 99, 025012 (2019)",
+      "doi": "10.1103/PhysRevD.99.025012",
       "title": "Explosive particle creation by instantaneous change of boundary condition",
       "authors": [
         "Umpei Miyamoto"
@@ -268,6 +286,8 @@ window.SITE_DATA = {
     {
       "id": "1710.08581",
       "year": "2017",
+      "citation": "Physical Review D 96, 104018 (2017)",
+      "doi": "10.1103/PhysRevD.96.104018",
       "title": "Sensitivity of pulsar light curves to spacetime geometry and efficacy of analytic approximations",
       "authors": [
         "Hajime Sotani",
@@ -287,6 +307,8 @@ window.SITE_DATA = {
     {
       "id": "1705.00486",
       "year": "2017",
+      "citation": "Journal of High Energy Physics 06, 033 (2017)",
+      "doi": "10.1007/JHEP06(2017)033",
       "title": "Non-linear perturbation of black branes at large $D$",
       "authors": [
         "Umpei Miyamoto"
@@ -307,6 +329,8 @@ window.SITE_DATA = {
     {
       "id": "1609.03022",
       "year": "2016",
+      "citation": "Physical Review D 95, 124019 (2017)",
+      "doi": "10.1103/PhysRevD.95.124019",
       "title": "Escape probability of the super-Penrose process",
       "authors": [
         "Kota Ogasawara",
@@ -330,6 +354,8 @@ window.SITE_DATA = {
     {
       "id": "1606.08107",
       "year": "2016",
+      "citation": "Physical Review D 94, 024038 (2016)",
+      "doi": "10.1103/PhysRevD.94.024038",
       "title": "Consistent analytic approach to the efficiency of collisional Penrose process",
       "authors": [
         "Tomohiro Harada",
@@ -352,6 +378,8 @@ window.SITE_DATA = {
     {
       "id": "1601.01172",
       "year": "2016",
+      "citation": "Physical Review D 94, 025006 (2016)",
+      "doi": "10.1103/PhysRevD.94.025006",
       "title": "Vacuum excitation by sudden appearance and disappearance of a Dirichlet wall in a cavity",
       "authors": [
         "Tomohiro Harada",
@@ -374,6 +402,8 @@ window.SITE_DATA = {
     {
       "id": "1511.00110",
       "year": "2015",
+      "citation": "Physical Review D 93, 044054 (2016)",
+      "doi": "10.1103/PhysRevD.93.044054",
       "title": "High efficiency of collisional Penrose process requires heavy particle production",
       "authors": [
         "Kota Ogasawara",
@@ -396,6 +426,8 @@ window.SITE_DATA = {
     {
       "id": "1508.03119",
       "year": "2015",
+      "citation": "Physical Review D 92, 044052 (2015)",
+      "doi": "10.1103/PhysRevD.92.044052",
       "title": "Strong gravitational lensing by an electrically charged black hole in Eddington-inspired Born-Infeld gravity",
       "authors": [
         "Hajime Sotani",
@@ -416,6 +448,8 @@ window.SITE_DATA = {
     {
       "id": "1412.4173",
       "year": "2014",
+      "citation": "Physical Review D 90, 124087 (2014)",
+      "doi": "10.1103/PhysRevD.90.124087",
       "title": "Properties of an electrically charged black hole in Eddington-inspired Born-Infeld gravity",
       "authors": [
         "Hajime Sotani",
@@ -436,6 +470,8 @@ window.SITE_DATA = {
     {
       "id": "1312.5843",
       "year": "2013",
+      "citation": "Classical and Quantum Gravity 31, 045002 (2014)",
+      "doi": "10.1088/0264-9381/31/4/045002",
       "title": "Naked singularity explosion in higher-dimensional dust collapse",
       "authors": [
         "Masahiro Shimano",
@@ -456,6 +492,8 @@ window.SITE_DATA = {
     {
       "id": "1212.6701",
       "year": "2012",
+      "citation": "Physical Review D 87, 127502 (2013)",
+      "doi": "10.1103/PhysRevD.87.127502",
       "title": "Escape of superheavy and highly energetic particles produced by particle collisions near maximally charged black holes",
       "authors": [
         "Hiroya Nemoto",
@@ -479,6 +517,8 @@ window.SITE_DATA = {
     {
       "id": "1205.7088",
       "year": "2012",
+      "citation": "Physical Review D 86, 024027 (2012)",
+      "doi": "10.1103/PhysRevD.86.024027",
       "title": "Upper limits of particle emission from high-energy collision and reaction near a maximally rotating Kerr black hole",
       "authors": [
         "Tomohiro Harada",
@@ -501,6 +541,8 @@ window.SITE_DATA = {
     {
       "id": "1205.3211",
       "year": "2012",
+      "citation": "Physical Review E 85, 051133 (2012)",
+      "doi": "10.1103/PhysRevE.85.051133",
       "title": "Information metric from a linear sigma model",
       "authors": [
         "Umpei Miyamoto",
@@ -521,6 +563,8 @@ window.SITE_DATA = {
     {
       "id": "1108.0248",
       "year": "2011",
+      "citation": "Progress of Theoretical and Experimental Physics 2013, 053E01",
+      "doi": "10.1093/ptep/ptt027",
       "title": "Weak cosmic censorship in gravitational collapse with astrophysical parameter values",
       "authors": [
         "Umpei Miyamoto",
@@ -542,6 +586,8 @@ window.SITE_DATA = {
     {
       "id": "1108.0210",
       "year": "2011",
+      "citation": "Physical Review D 84, 064045 (2011)",
+      "doi": "10.1103/PhysRevD.84.064045",
       "title": "Naked Singularity Explosion in Higher Dimensions",
       "authors": [
         "Umpei Miyamoto",
@@ -564,6 +610,8 @@ window.SITE_DATA = {
     {
       "id": "1105.5233",
       "year": "2011",
+      "citation": "Journal of Fluid Mechanics 700, 441–458 (2012)",
+      "doi": "10.1017/jfm.2012.142",
       "title": "Instability of Compressible Drops and Jets",
       "authors": [
         "Umpei Miyamoto"
@@ -583,6 +631,8 @@ window.SITE_DATA = {
     {
       "id": "1012.2374",
       "year": "2010",
+      "citation": "Physical Review D 83, 084054 (2011)",
+      "doi": "10.1103/PhysRevD.83.084054",
       "title": "Particle Creation by Naked Singularities in Higher Dimensions",
       "authors": [
         "Umpei Miyamoto",
@@ -605,6 +655,8 @@ window.SITE_DATA = {
     {
       "id": "1007.4610",
       "year": "2010",
+      "citation": "Physical Review D 82, 121501 (2010)",
+      "doi": "10.1103/PhysRevD.82.121501",
       "title": "Visible borders of spacetime generated by high-energy collisions",
       "authors": [
         "Ken-ichi Nakao",
@@ -626,6 +678,8 @@ window.SITE_DATA = {
     {
       "id": "1007.4302",
       "year": "2010",
+      "citation": "Journal of High Energy Physics 10, 011 (2010)",
+      "doi": "10.1007/JHEP10(2010)011",
       "title": "One-Dimensional Approximation of Viscous Flows",
       "authors": [
         "Umpei Miyamoto"
@@ -645,6 +699,8 @@ window.SITE_DATA = {
     {
       "id": "0911.1187",
       "year": "2009",
+      "citation": "International Journal of Modern Physics D 20, 111–118 (2011)",
+      "doi": "10.1142/S0218271811018652",
       "title": "Uniqueness of static spherically symmetric vacuum solutions in the IR limit of Hořava-Lifshitz gravity",
       "authors": [
         "Tomohiro Harada",
@@ -667,6 +723,8 @@ window.SITE_DATA = {
     {
       "id": "0908.1019",
       "year": "2009",
+      "citation": "Physical Review D 80, 084011 (2009)",
+      "doi": "10.1103/PhysRevD.80.084011",
       "title": "Stability of branes trapped by d-dimensional black holes",
       "authors": [
         "Kenta Hioki",
@@ -689,6 +747,8 @@ window.SITE_DATA = {
     {
       "id": "0906.0264",
       "year": "2009",
+      "citation": "Classical and Quantum Gravity 26, 185008 (2009)",
+      "doi": "10.1088/0264-9381/26/18/185008",
       "title": "The Bernstein Conjecture, Minimal Cones, and Critical Dimensions",
       "authors": [
         "Gary W. Gibbons",
@@ -711,6 +771,8 @@ window.SITE_DATA = {
     {
       "id": "0811.2305",
       "year": "2008",
+      "citation": "Journal of High Energy Physics 03, 066 (2009)",
+      "doi": "10.1088/1126-6708/2009/03/066",
       "title": "Black hole-black string phase transitions from hydrodynamics",
       "authors": [],
       "categories": [
@@ -729,6 +791,8 @@ window.SITE_DATA = {
     {
       "id": "0805.3146",
       "year": "2008",
+      "citation": "Physical Review D 78, 044007 (2008)",
+      "doi": "10.1103/PhysRevD.78.044007",
       "title": "Hidden symmetries, null geodesics, and photon capture in the Sen black hole",
       "authors": [],
       "categories": [
@@ -747,6 +811,8 @@ window.SITE_DATA = {
     {
       "id": "0804.1723",
       "year": "2008",
+      "citation": "Physical Review D 78, 026001 (2008)",
+      "doi": "10.1103/PhysRevD.78.026001",
       "title": "Curvature driven diffusion, Rayleigh-Plateau, and Gregory-Laflamme",
       "authors": [],
       "categories": [
@@ -776,6 +842,8 @@ window.SITE_DATA = {
     {
       "id": "0803.3037",
       "year": "2008",
+      "citation": "Physics Letters B 664, 103–106 (2008)",
+      "doi": "10.1016/j.physletb.2008.05.010",
       "title": "Liquid bridges and black strings in higher dimensions",
       "authors": [],
       "categories": [
@@ -817,6 +885,8 @@ window.SITE_DATA = {
     {
       "id": "0709.1028",
       "year": "2007",
+      "citation": "Physics Letters B 659, 380–384 (2008)",
+      "doi": "10.1016/j.physletb.2007.10.088",
       "title": "Analytic evidence for the Gubser-Mitra conjecture",
       "authors": [
         "Umpei Miyamoto"
@@ -836,6 +906,8 @@ window.SITE_DATA = {
     {
       "id": "0709.1011",
       "year": "2007",
+      "citation": "Physical Review D 77, 024026 (2008)",
+      "doi": "10.1103/PhysRevD.77.024026",
       "title": "Generic features of Einstein-Aether black holes",
       "authors": [
         "Takashi Tamaki",
@@ -857,6 +929,8 @@ window.SITE_DATA = {
     {
       "id": "0707.0168",
       "year": "2007",
+      "citation": "Physical Review D 76, 084038 (2007)",
+      "doi": "10.1103/PhysRevD.76.084038",
       "title": "Hawking radiation of a vector field and gravitational anomalies",
       "authors": [
         "Keiju Murata",
@@ -878,6 +952,8 @@ window.SITE_DATA = {
     {
       "id": "0706.1555",
       "year": "2007",
+      "citation": "Classical and Quantum Gravity 24, 5527–5540 (2007)",
+      "doi": "10.1088/0264-9381/24/22/015",
       "title": "High and Low Dimensions in The Black Hole Negative Mode",
       "authors": [
         "Vadim Asnin",
@@ -902,6 +978,8 @@ window.SITE_DATA = {
     {
       "id": "0705.3150",
       "year": "2007",
+      "citation": "Physical Review D 77, 024020 (2008)",
+      "doi": "10.1103/PhysRevD.77.024020",
       "title": "On Hawking radiation from black rings",
       "authors": [
         "Umpei Miyamoto",
@@ -923,6 +1001,8 @@ window.SITE_DATA = {
     {
       "id": "gr-qc/0609046",
       "year": "2006",
+      "citation": "Journal of High Energy Physics 12, 048 (2006)",
+      "doi": "10.1088/1126-6708/2006/12/048",
       "title": "New stable phase of non-uniform charged black strings",
       "authors": [
         "Umpei Miyamoto",
@@ -943,6 +1023,8 @@ window.SITE_DATA = {
     {
       "id": "hep-th/0506019",
       "year": "2005",
+      "citation": "Classical and Quantum Gravity 22, 3853–3873 (2005)",
+      "doi": "10.1088/0264-9381/22/19/004",
       "title": "On non-uniform smeared black branes",
       "authors": [
         "Hideaki Kudoh",
@@ -963,6 +1045,8 @@ window.SITE_DATA = {
     {
       "id": "gr-qc/0411100",
       "year": "2004",
+      "citation": "Progress of Theoretical Physics 113, 513–533 (2005)",
+      "doi": "10.1143/PTP.113.513",
       "title": "Quantum Effect and Curvature Strength of Naked Singularities",
       "authors": [
         "Umpei Miyamoto",
@@ -987,6 +1071,8 @@ window.SITE_DATA = {
     {
       "id": "gr-qc/0312080",
       "year": "2003",
+      "citation": "Physical Review D 69, 104005 (2004)",
+      "doi": "10.1103/PhysRevD.69.104005",
       "title": "Semiclassical Instability of the Cauchy Horizon in Self-Similar Collapse",
       "authors": [
         "Umpei Miyamoto",
@@ -1010,6 +1096,8 @@ window.SITE_DATA = {
     {
       "id": "gr-qc/0208002",
       "year": "2002",
+      "citation": "Physical Review D 66, 105003 (2002)",
+      "doi": "10.1103/PhysRevD.66.105003",
       "title": "Particle velocity in noncommutative space-time",
       "authors": [],
       "categories": [
@@ -1029,6 +1117,8 @@ window.SITE_DATA = {
     {
       "id": "gr-qc/0111056",
       "year": "2001",
+      "citation": "Physical Review D 65, 083003 (2002)",
+      "doi": "10.1103/PhysRevD.65.083003",
       "title": "Have we already detected astrophysical symptoms of space-time noncommutativity ?",
       "authors": [],
       "categories": [
