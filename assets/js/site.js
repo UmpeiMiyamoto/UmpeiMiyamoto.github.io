@@ -242,7 +242,7 @@ window.initializeSitePage = function () {
         let papers = (data.publications || []).filter(themeFilters[theme] || themeFilters.all);
         if (query) papers = papers.filter(function (paper) {
           return [paper.title, (paper.authors || []).join(" "), paper.year, paper.primary, ...(paper.categories || []),
-            paper.summary, paper.summaryJa, paper.id, paper.dataDoi].join(" ").toLowerCase().includes(query);
+            paper.summary, paper.summaryJa, paper.id, paper.citation, paper.doi, paper.dataDoi].join(" ").toLowerCase().includes(query);
         });
         if (limit > 0) papers = papers.slice(0, limit);
         const math = refreshMath && withSummary && window.MathJax;
@@ -250,14 +250,16 @@ window.initializeSitePage = function () {
         list.innerHTML = papers.length ? papers.map(function (paper) {
           const cats = (paper.categories || []).slice(0, 3).map(function (cat) { return `<span class="tag">${escapeHTML(cat)}</span>`; }).join("");
           const summary = lang === "ja" ? getJapanesePublicationSummary(paper) : truncate(paper.summary, 360);
+          const articleUrl = paper.doi ? "https://doi.org/" + paper.doi : paper.url;
           return `<article class="paper-card">
             <div class="paper-meta">
-              <span>${escapeHTML(paper.year)}</span>
+              <span>${escapeHTML(paper.citation || paper.year)}</span>
               <span>${escapeHTML((paper.authors || []).join(", "))}</span>
+              ${paper.doi ? `<a href="${escapeHTML(articleUrl)}">DOI: ${escapeHTML(paper.doi)}</a>` : ""}
               <a href="${escapeHTML(paper.url)}">${labels[lang].arxiv}:${escapeHTML(paper.id)}</a>
               ${paper.dataDoi ? `<a href="https://doi.org/${escapeHTML(paper.dataDoi)}">${lang === "ja" ? "数値データとコード" : "Numerical data and code"} (Zenodo)</a>` : ""}
             </div>
-            <h3><a href="${escapeHTML(paper.url)}">${escapeHTML(paper.title)}</a></h3>
+            <h3><a href="${escapeHTML(articleUrl)}">${escapeHTML(paper.title)}</a></h3>
             ${withSummary ? `<p class="paper-summary">${escapeHTML(summary)}</p>` : ""}
             <div class="tag-row">${cats}</div>
           </article>`;

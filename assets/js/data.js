@@ -44,6 +44,8 @@ window.SITE_DATA = {
     {
       "id": "2606.21921",
       "year": "2026",
+      "citation": "Physical Review D 114, 124048 (2026)",
+      "doi": "10.1103/zz5z-wjlc",
       "title": "Determining Kerr black hole spin and inclination from a segment of the critical curve in black hole images",
       "authors": [
         "Kenta Hioki",
